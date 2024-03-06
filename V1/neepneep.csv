@@ -1,0 +1,9 @@
+Comment,Designator,Footprint,LCSC
+"Battery","BT1","Battery:BatteryHolder_Keystone_1060_1x2032",""
+"Buzzer","BZ1","Buzzer_Beeper:Buzzer_12x9.5RM7.6",""
+"47uF","C1","Capacitor_SMD:C_0805_2012Metric",""
+"LED","D1","LED_SMD:LED_0805_2012Metric",""
+"Conn_01x06_Male","J1","Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical",""
+"R","R1,R2","Resistor_SMD:R_0805_2012Metric",""
+"MOMENTARY-SWITCH-SPST-SMD-6.0X3.5MM","SW1","Button_Switch_SMD:SW_SPST_B3U-1000P",""
+"ATtiny13A-SSU","U1","Package_SO:SOIC-8_3.9x4.9mm_P1.27mm",""

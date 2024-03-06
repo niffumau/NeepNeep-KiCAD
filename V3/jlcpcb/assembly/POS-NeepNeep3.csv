@@ -1,0 +1,16 @@
+Designator,Val,Package,Mid X,Mid Y,Rotation,Layer
+BZ1,Buzzer,Buzzer_SMD-2_9.0x10.5x3.2,105.454862,-101.2,90.0,top
+C1,47uF,C_0805_2012Metric,92.2,-107.05,0.0,top
+C2,100nF,C_0805_2012Metric,91.35,-105.0,0.0,top
+D1,LED,LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder,92.375,-95.775,-90.0,top
+D2,LED,LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder,98.1,-95.85,-90.0,top
+J1,Conn_02x03_Odd_Even,PinHeader_1x06_P1.27mm_Vertical,96.76,-110.85,90.0,top
+R1,220R,R_0805_2012Metric,104.475,-91.9,-90.0,top
+R2,220R,R_0805_2012Metric,94.425,-95.95,-90.0,top
+R3,220R,R_0805_2012Metric,100.15,-95.875,-90.0,top
+R4,220R,R_0805_2012Metric,97.3,-106.9,0.0,top
+R5,220R,R_0805_2012Metric,95.4,-92.0,-90.0,top
+R6,10K,R_0805_2012Metric,104.75,-108.05,180.0,top
+SW2,SW_Push,SW_SPST_3x4MM_2PIN,101.75,-91.05,-90.0,top
+SW3,SW_Push,SW_SPST_3x4MM_2PIN,98.25,-91.05,-90.0,top
+U1,ATtiny45-20S,SOIC-8W_5.3x5.3mm_P1.27mm,95.6,-100.9,90.0,top

@@ -1,0 +1,20 @@
+Comment,Designator,Footprint,LCSC
+Buzzer,BZ1,Buzzer_CUI_CPT-9019S-SMT Universal,C391032
+ATTINY13A-SSUR,U1,SOIC-8S1 AND 8S2,C40382
+SW_Push,"SW2,SW3",SW_SPST_3x4MM_2PIN,C557591
+LED,"D1,D2",LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder,C84256
+Battery,BT1,BatteryHolder_SMD_TAB_2032,C964835
+Conn_02x03_Odd_Even,J1,PRG-Header_1x06_P1.27mm,
+47uF,C1,C_0805_2012Metric,
+220R,R2,R_0805_2012Metric,
+220R,R1,R_0805_2012Metric,
+220R,R3,R_0805_2012Metric,
+6R8,R4,R_0805_2012Metric,
+10K,R6,R_0805_2012Metric,
+220R,R5,R_0805_2012Metric,
+100nF,C2,C_0805_2012Metric,
+1k,R8,R_0805_2012Metric,
+SolderJumper_2_Open,JP1,SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm,
+MMBT3904,Q1,SOT-23,
+SolderJumper_2_Open,JP2,SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm,
+1k,R7,R_0805_2012Metric,

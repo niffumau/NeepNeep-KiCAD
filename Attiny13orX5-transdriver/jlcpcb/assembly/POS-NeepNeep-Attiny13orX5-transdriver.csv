@@ -1,0 +1,19 @@
+Designator,Val,Package,Mid X,Mid Y,Rotation,Layer
+BZ1,Buzzer,Buzzer_CUI_CPT-9019S-SMT Universal,105.0,-99.5,180.0,top
+C1,47uF,C_0805_2012Metric,92.2,-105.4,-90.0,top
+C2,100nF,C_0805_2012Metric,90.2,-105.4,-90.0,top
+D1,LED,LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder,89.4,-96.2,-90.0,top
+D2,LED,LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder,97.4,-96.2,-90.0,top
+J1,Conn_02x03_Odd_Even,PRG-Header_1x06_P1.27mm,96.825,-111.0,90.0,top
+Q1,MMBT3904,SOT-23,106.3,-107.8,270.0,top
+R1,220R,R_0805_2012Metric,95.2,-89.8,180.0,top
+R2,220R,R_0805_2012Metric,91.4,-96.3,-90.0,top
+R3,220R,R_0805_2012Metric,95.4,-96.3,-90.0,top
+R4,6R8,R_0805_2012Metric,97.1,-104.7,0.0,top
+R5,220R,R_0805_2012Metric,93.4,-96.3,-90.0,top
+R6,10K,R_0805_2012Metric,94.3,-105.4,-90.0,top
+R7,1k,R_0805_2012Metric,97.1,-106.7,0.0,top
+R8,1k,R_0805_2012Metric,100.8,-106.7,180.0,top
+SW2,SW_Push,SW_SPST_3x4MM_2PIN,99.8,-89.9,0.0,top
+SW3,SW_Push,SW_SPST_3x4MM_2PIN,93.9,-92.6,180.0,top
+U1,ATTINY13A-SSUR,SOIC-8S1 AND 8S2,93.2,-100.875,90.0,top

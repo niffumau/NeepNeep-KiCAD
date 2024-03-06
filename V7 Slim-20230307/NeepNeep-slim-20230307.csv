@@ -1,0 +1,9 @@
+Comment,Designator,Footprint,LCSC
+"Battery","BT1","Global Kicad FootprintLibrary:BatteryHolder_SMD_TAB_2032","C70377"
+"Buzzer","BZ1","Global Kicad FootprintLibrary:Buzzer_CUI_CPT-9019S-SMT","C391032"
+"47uF","C1","Capacitor_SMD:C_0805_2012Metric",""
+"LED","D1,D2","LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder","C84256"
+"220R","R1,R2,R3,R4","Resistor_SMD:R_0805_2012Metric",""
+"MOMENTARY-SWITCH-SPST-SMD-6.0X3.5MM","SW1","Global Kicad FootprintLibrary:SW_SPST_3x4MM_2PIN","C557591"
+"SW_Push","SW2","Global Kicad FootprintLibrary:SW_SPST_3x4MM_2PIN","C557591"
+"ATtiny13A-SSU","U1","Package_SO:SOIC-8_3.9x4.9mm_P1.27mm","C40382"
